@@ -1,0 +1,6 @@
+{
+  "name": "Phân công lịch dạy",
+  "description": "Ứng dụng web hỗ trợ trưởng bộ môn phân công lịch dạy, theo dõi thời gian giảng dạy và phân tích trực quan hóa lịch giảng dạy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
